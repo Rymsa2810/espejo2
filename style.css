@@ -1,0 +1,53 @@
+/* Estilo general */
+body {
+  margin: 0;
+  background-color: #000;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Video de publicidad */
+#publicidad video {
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+}
+
+/* Cámara */
+#camara {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+
+#videoCamara {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scaleX(-1); /* efecto espejo */
+}
+
+/* Mensajes motivacionales */
+.mensaje {
+  position: absolute;
+  bottom: 10%;
+  width: 100%;
+  text-align: center;
+  color: #fff;
+  font-size: 2rem;
+  font-weight: bold;
+  text-shadow: 0 0 20px rgba(0,0,0,0.8);
+  animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.oculto {
+  display: none;
+}
